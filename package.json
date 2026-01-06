@@ -55,7 +55,7 @@
     "wait-on": "^6.0.0"
   },
   "devDependencies": {
-    "electron": "^15.1.1",
+    "electron": "^35.7.5",
     "electron-builder": "^22.11.7",
     "electron-notarize": "^1.1.1"
   }
